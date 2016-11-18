@@ -42,3 +42,6 @@ The general layout is that the `crawler` directory includes a list of `organizat
   - The required mappings are `project`, `session`, and `participant_id`
   - Other mapping are optional and basic demographic information is recommended to be mapped (e.g., age, sex, and handedness)
   - A description of the mapping file format is available at: https://github.com/OpenNeuroLab/metasearch/wiki/Mapping-Format
+
+## Generating the Common (Mapped) Phenotypic File
+1. Submit a Pull Request on Github and we will pull in your changes and update things on our end!
